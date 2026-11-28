@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:58:51.882926+00:00",
+  "updated": "2026-11-28T23:35:16.833085+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -318,6 +318,12 @@
       "date": "2026-11-25T15:00:00+00:00"
     },
     {
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "source": "Dark Reading",
+      "date": "2026-11-25T14:06:06+00:00"
+    },
+    {
       "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
       "source": "Dark Reading",
@@ -334,6 +340,12 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "date": "2026-11-25T12:00:00+00:00"
+    },
+    {
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "source": "Dark Reading",
+      "date": "2026-11-24T23:30:19+00:00"
     },
     {
       "title": "Satellites Have a Ground-Level Cybersecurity Problem",
@@ -394,18 +406,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
       "source": "Dark Reading",
       "date": "2026-11-23T20:13:48+00:00"
-    },
-    {
-      "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-      "url": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-      "source": "Dark Reading",
-      "date": "2026-11-23T17:45:52+00:00"
-    },
-    {
-      "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-      "source": "Dark Reading",
-      "date": "2026-11-23T16:17:21+00:00"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
