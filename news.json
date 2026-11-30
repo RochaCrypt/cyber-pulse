@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:58:22.399349+00:00",
+  "updated": "2026-11-30T15:10:38.974446+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,108 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T15:01:11+00:00"
+    },
+    {
+      "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+      "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+      "source": "The Record",
+      "date": "2026-11-30T15:00:00+00:00"
+    },
+    {
+      "title": "Japan’s JERA power company says it was hacked",
+      "url": "https://therecord.media/japan-jera-cyberattack-energy",
+      "source": "The Record",
+      "date": "2026-11-30T13:30:00+00:00"
+    },
+    {
+      "title": "Czechia suspends government portals, digital ID service after cyberattack",
+      "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+      "source": "The Record",
+      "date": "2026-11-30T13:15:00+00:00"
+    },
+    {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T13:08:08+00:00"
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T12:39:54+00:00"
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News",
+      "date": "2026-11-30T12:23:02+00:00"
+    },
+    {
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "source": "The Hacker News",
+      "date": "2026-11-30T12:04:14+00:00"
+    },
+    {
+      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "source": "SecurityWeek",
+      "date": "2026-11-30T12:00:00+00:00"
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T11:24:10+00:00"
+    },
+    {
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "source": "The Hacker News",
+      "date": "2026-11-30T10:43:14+00:00"
+    },
+    {
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T10:10:14+00:00"
+    },
+    {
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
+      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "source": "SecurityWeek",
+      "date": "2026-11-30T10:02:45+00:00"
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T08:53:56+00:00"
+    },
+    {
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "source": "The Hacker News",
+      "date": "2026-11-30T08:51:11+00:00"
+    },
+    {
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "date": "2026-11-30T08:22:53+00:00"
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "date": "2026-11-30T05:46:07+00:00"
+    },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -90,12 +192,6 @@
       "date": "2026-11-27T15:00:10+00:00"
     },
     {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T14:22:06+00:00"
-    },
-    {
       "title": "Japan’s education ministry discloses breach of government procurement system",
       "url": "https://therecord.media/japan-education-ministry-cyberattack",
       "source": "The Record",
@@ -126,12 +222,6 @@
       "date": "2026-11-27T11:49:34+00:00"
     },
     {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T11:18:36+00:00"
-    },
-    {
       "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
       "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
       "source": "SecurityWeek",
@@ -144,18 +234,6 @@
       "date": "2026-11-27T10:32:18+00:00"
     },
     {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T10:10:15+00:00"
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T09:56:36+00:00"
-    },
-    {
       "title": "100,000 Potentially Impacted by Colorado Data Breach",
       "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
       "source": "SecurityWeek",
@@ -166,18 +244,6 @@
       "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
       "source": "The Hacker News",
       "date": "2026-11-27T09:29:30+00:00"
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T09:08:16+00:00"
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T08:06:58+00:00"
     },
     {
       "title": "Hex Package Manager Warns of Potential Data Breach",
@@ -204,18 +270,6 @@
       "date": "2026-11-27T05:48:20+00:00"
     },
     {
-      "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-      "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-      "source": "The Record",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "title": "British government takes services offline following ‘cyber incident’",
-      "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-      "source": "The Record",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
       "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
       "source": "The Hacker News",
@@ -240,64 +294,16 @@
       "date": "2026-11-26T13:04:06+00:00"
     },
     {
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-      "source": "SecurityWeek",
-      "date": "2026-11-26T11:35:25+00:00"
-    },
-    {
       "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
       "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
       "source": "The Hacker News",
       "date": "2026-11-26T10:57:55+00:00"
     },
     {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "source": "The Hacker News",
-      "date": "2026-11-26T10:57:25+00:00"
-    },
-    {
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-      "source": "SecurityWeek",
-      "date": "2026-11-26T09:12:26+00:00"
-    },
-    {
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-      "source": "SecurityWeek",
-      "date": "2026-11-26T08:32:10+00:00"
-    },
-    {
       "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
       "source": "Dark Reading",
       "date": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "source": "The Hacker News",
-      "date": "2026-11-26T07:02:34+00:00"
-    },
-    {
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "source": "The Hacker News",
-      "date": "2026-11-26T06:44:46+00:00"
-    },
-    {
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-      "source": "The Hacker News",
-      "date": "2026-11-26T03:48:52+00:00"
-    },
-    {
-      "title": "UK’s long-awaited National Cyber Action Plan delayed until December",
-      "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-      "source": "The Record",
-      "date": "2026-11-26T00:00:00+00:00"
     },
     {
       "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
@@ -328,12 +334,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
       "source": "Dark Reading",
       "date": "2026-11-25T14:00:00+00:00"
-    },
-    {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "source": "The Hacker News",
-      "date": "2026-11-25T12:48:54+00:00"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
