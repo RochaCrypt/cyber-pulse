@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:25:48.927684+00:00",
+  "updated": "2026-12-04T22:21:10.358279+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -12,10 +12,94 @@
   ],
   "items": [
     {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T21:56:42+00:00"
+    },
+    {
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "date": "2026-12-04T21:00:00+00:00"
+    },
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "source": "Dark Reading",
+      "date": "2026-12-04T20:39:25+00:00"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T19:18:19+00:00"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T18:09:49+00:00"
+    },
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "The Record",
+      "date": "2026-12-04T17:30:00+00:00"
+    },
+    {
+      "title": "DoorDash says AI tools used to steal user data",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "The Record",
+      "date": "2026-12-04T16:47:00+00:00"
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "source": "Dark Reading",
+      "date": "2026-12-04T16:25:19+00:00"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04T16:16:11+00:00"
+    },
+    {
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "source": "SecurityWeek",
+      "date": "2026-12-04T15:13:53+00:00"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04T15:00:10+00:00"
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "source": "Dark Reading",
+      "date": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "date": "2026-12-04T15:00:00+00:00"
+    },
+    {
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
       "source": "BleepingComputer",
       "date": "2026-12-04T14:15:23+00:00"
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "source": "Dark Reading",
+      "date": "2026-12-04T14:14:58+00:00"
     },
     {
       "title": "Polish public health institute restricts IT access after cyber incident",
@@ -24,22 +108,10 @@
       "date": "2026-12-04T14:13:00+00:00"
     },
     {
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "url": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "date": "2026-12-04T14:00:00+00:00"
-    },
-    {
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
       "source": "SecurityWeek",
       "date": "2026-12-04T13:18:36+00:00"
-    },
-    {
-      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-      "url": "https://therecord.media/china-hackers-russia-belarus",
-      "source": "The Record",
-      "date": "2026-12-04T13:15:00+00:00"
     },
     {
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -52,6 +124,12 @@
       "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
       "source": "The Hacker News",
       "date": "2026-12-04T12:02:04+00:00"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-04T12:00:00+00:00"
     },
     {
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -204,12 +282,6 @@
       "date": "2026-12-03T20:50:06+00:00"
     },
     {
-      "title": "European Commission: Meta likely broke the law by allowing scam ads",
-      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "source": "The Record",
-      "date": "2026-12-03T20:18:00+00:00"
-    },
-    {
       "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
       "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
       "source": "BleepingComputer",
@@ -226,12 +298,6 @@
       "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
       "source": "The Hacker News",
       "date": "2026-12-03T17:45:35+00:00"
-    },
-    {
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-      "source": "The Record",
-      "date": "2026-12-03T17:45:00+00:00"
     },
     {
       "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -264,34 +330,10 @@
       "date": "2026-12-03T16:04:12+00:00"
     },
     {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T15:01:11+00:00"
-    },
-    {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T14:14:17+00:00"
-    },
-    {
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
       "source": "The Hacker News",
       "date": "2026-12-03T14:13:09+00:00"
-    },
-    {
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-      "source": "SecurityWeek",
-      "date": "2026-12-03T13:51:00+00:00"
-    },
-    {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T13:30:00+00:00"
     },
     {
       "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
@@ -300,22 +342,10 @@
       "date": "2026-12-03T12:34:55+00:00"
     },
     {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "source": "The Hacker News",
-      "date": "2026-12-03T12:03:32+00:00"
-    },
-    {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "source": "CISA Advisories",
       "date": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03T11:33:14+00:00"
     },
     {
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -366,18 +396,6 @@
       "date": "2026-12-01T21:33:10+00:00"
     },
     {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "source": "Dark Reading",
-      "date": "2026-12-01T21:09:18+00:00"
-    },
-    {
-      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-      "source": "Dark Reading",
-      "date": "2026-12-01T15:42:30+00:00"
-    },
-    {
       "title": "Nextgen Healthcare Mirth Connect",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
       "source": "CISA Advisories",
@@ -394,18 +412,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
       "source": "CISA Advisories",
       "date": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-      "source": "Dark Reading",
-      "date": "2026-11-30T23:02:20+00:00"
-    },
-    {
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-      "source": "Dark Reading",
-      "date": "2026-11-30T22:09:52+00:00"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -466,12 +472,6 @@
       "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "source": "Krebs on Security",
       "date": "2026-11-21T00:36:39+00:00"
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "date": "2026-11-20T12:00:00+00:00"
     },
     {
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
