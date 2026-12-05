@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:06:17.433233+00:00",
+  "updated": "2026-12-05T14:02:00.969218+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,36 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:17:01+00:00"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:16:48+00:00"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:04:59+00:00"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T05:55:22+00:00"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T05:51:09+00:00"
+    },
     {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -174,12 +204,6 @@
       "date": "2026-12-04T10:42:06+00:00"
     },
     {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "date": "2026-12-04T09:56:39+00:00"
-    },
-    {
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
       "source": "BleepingComputer",
@@ -306,18 +330,6 @@
       "date": "2026-12-03T17:43:10+00:00"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "source": "The Hacker News",
-      "date": "2026-12-03T17:24:41+00:00"
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "source": "The Hacker News",
-      "date": "2026-12-03T17:04:49+00:00"
-    },
-    {
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
       "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
       "source": "SecurityWeek",
@@ -328,18 +340,6 @@
       "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
       "source": "SecurityWeek",
       "date": "2026-12-03T16:04:12+00:00"
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "source": "The Hacker News",
-      "date": "2026-12-03T14:13:09+00:00"
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "source": "The Hacker News",
-      "date": "2026-12-03T12:34:55+00:00"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
