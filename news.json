@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:07:35.379529+00:00",
+  "updated": "2026-12-07T03:01:40.925152+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,12 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06T21:27:55+00:00"
+    },
     {
       "title": "Liberty Mutual investigates data breach after hackers email customers",
       "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
@@ -268,12 +274,6 @@
       "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "source": "SecurityWeek",
       "date": "2026-12-04T10:51:24+00:00"
-    },
-    {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T10:50:25+00:00"
     },
     {
       "title": "UK Advances Targeted Ransomware Payment Ban",
