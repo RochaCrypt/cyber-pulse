@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:00:21.733168+00:00",
+  "updated": "2026-12-08T16:16:02.659049+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,162 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "source": "The Record",
+      "date": "2026-12-08T15:45:00+00:00"
+    },
+    {
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "source": "Dark Reading",
+      "date": "2026-12-08T15:35:21+00:00"
+    },
+    {
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "source": "The Record",
+      "date": "2026-12-08T15:08:00+00:00"
+    },
+    {
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T15:02:56+00:00"
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-08T15:01:11+00:00"
+    },
+    {
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "source": "The Record",
+      "date": "2026-12-08T14:47:00+00:00"
+    },
+    {
+      "title": "NYC pension fund says vendor incident exposed member data",
+      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "source": "The Record",
+      "date": "2026-12-08T14:41:00+00:00"
+    },
+    {
+      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "source": "The Record",
+      "date": "2026-12-08T14:40:00+00:00"
+    },
+    {
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T13:29:32+00:00"
+    },
+    {
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T11:53:13+00:00"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T11:39:46+00:00"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "date": "2026-12-08T11:35:20+00:00"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T11:20:18+00:00"
+    },
+    {
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T10:50:20+00:00"
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T10:49:13+00:00"
+    },
+    {
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T10:40:24+00:00"
+    },
+    {
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T10:30:19+00:00"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-08T09:57:06+00:00"
+    },
+    {
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08T08:57:35+00:00"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T08:48:17+00:00"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-12-08T08:38:40+00:00"
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T07:44:42+00:00"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "date": "2026-12-08T07:36:09+00:00"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T06:10:57+00:00"
+    },
     {
       "title": "AARP takes systems offline over AI-related security concerns",
       "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -42,12 +198,6 @@
       "date": "2026-12-07T21:35:47+00:00"
     },
     {
-      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
-      "source": "The Record",
-      "date": "2026-12-07T20:44:00+00:00"
-    },
-    {
       "title": "LG Energy Solution cyberattack disrupts global production",
       "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
       "source": "BleepingComputer",
@@ -70,12 +220,6 @@
       "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
       "source": "The Hacker News",
       "date": "2026-12-07T17:50:04+00:00"
-    },
-    {
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "date": "2026-12-07T16:22:00+00:00"
     },
     {
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -102,18 +246,6 @@
       "date": "2026-12-07T14:51:42+00:00"
     },
     {
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "source": "The Record",
-      "date": "2026-12-07T14:32:00+00:00"
-    },
-    {
-      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-      "url": "https://therecord.media/reddit-online-safety-uk-fine",
-      "source": "The Record",
-      "date": "2026-12-07T14:30:00+00:00"
-    },
-    {
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
       "source": "SecurityWeek",
@@ -126,40 +258,16 @@
       "date": "2026-12-07T13:44:30+00:00"
     },
     {
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T13:25:47+00:00"
-    },
-    {
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories",
-      "source": "The Record",
-      "date": "2026-12-07T13:00:00+00:00"
-    },
-    {
       "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
       "source": "The Hacker News",
       "date": "2026-12-07T12:56:26+00:00"
     },
     {
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T12:49:10+00:00"
-    },
-    {
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
       "source": "BleepingComputer",
       "date": "2026-12-07T12:21:42+00:00"
-    },
-    {
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T12:00:38+00:00"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -180,46 +288,16 @@
       "date": "2026-12-07T11:18:27+00:00"
     },
     {
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T11:03:36+00:00"
-    },
-    {
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T10:49:47+00:00"
-    },
-    {
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T09:35:00+00:00"
-    },
-    {
       "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "source": "BleepingComputer",
       "date": "2026-12-07T09:34:17+00:00"
     },
     {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-07T08:30:41+00:00"
-    },
-    {
       "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
       "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
       "source": "The Hacker News",
       "date": "2026-12-07T08:28:10+00:00"
-    },
-    {
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-      "source": "SecurityWeek",
-      "date": "2026-12-07T07:48:45+00:00"
     },
     {
       "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
@@ -234,76 +312,10 @@
       "date": "2026-12-07T05:42:14+00:00"
     },
     {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T21:27:55+00:00"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T21:01:30+00:00"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T18:36:49+00:00"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-06T17:23:14+00:00"
-    },
-    {
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "source": "SecurityWeek",
-      "date": "2026-12-05T18:48:22+00:00"
-    },
-    {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "source": "The Hacker News",
       "date": "2026-12-05T18:12:30+00:00"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T17:28:53+00:00"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T11:17:01+00:00"
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T11:16:48+00:00"
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T11:04:59+00:00"
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T05:55:22+00:00"
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T05:51:09+00:00"
     },
     {
       "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
@@ -328,12 +340,6 @@
       "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
       "source": "Dark Reading",
       "date": "2026-12-04T16:25:19+00:00"
-    },
-    {
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-      "source": "SecurityWeek",
-      "date": "2026-12-04T15:13:53+00:00"
     },
     {
       "title": "Who's Responsible for the AI Agents Running in Your Network?",
@@ -376,12 +382,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
       "source": "Dark Reading",
       "date": "2026-12-03T21:23:04+00:00"
-    },
-    {
-      "title": "What We Missed: 1Password Breached Via GitHub Account",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-      "source": "Dark Reading",
-      "date": "2026-12-03T20:50:06+00:00"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
