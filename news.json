@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:00:17.680350+00:00",
+  "updated": "2026-12-13T09:57:55.046647+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,12 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "date": "2026-12-13T06:14:43+00:00"
+    },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -322,12 +328,6 @@
       "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
       "source": "Dark Reading",
       "date": "2026-12-10T19:38:50+00:00"
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "The Hacker News",
-      "date": "2026-12-10T18:44:25+00:00"
     },
     {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
