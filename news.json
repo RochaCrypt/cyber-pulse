@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:57:55.046647+00:00",
+  "updated": "2026-12-14T01:42:41.170612+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,12 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "date": "2026-12-13T15:26:13+00:00"
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -304,12 +310,6 @@
       "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
       "source": "The Hacker News",
       "date": "2026-12-11T05:03:54+00:00"
-    },
-    {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T23:15:51+00:00"
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
