@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:42:41.170612+00:00",
+  "updated": "2026-12-14T16:57:02.727189+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,192 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T16:36:17+00:00"
+    },
+    {
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "source": "Dark Reading",
+      "date": "2026-12-14T15:33:19+00:00"
+    },
+    {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T15:01:11+00:00"
+    },
+    {
+      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+      "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+      "source": "The Record",
+      "date": "2026-12-14T14:45:00+00:00"
+    },
+    {
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source": "The Record",
+      "date": "2026-12-14T14:30:00+00:00"
+    },
+    {
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T14:27:10+00:00"
+    },
+    {
+      "title": "Social Security Administration cuts links to state systems",
+      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+      "source": "The Record",
+      "date": "2026-12-14T14:24:00+00:00"
+    },
+    {
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T14:20:20+00:00"
+    },
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T14:04:56+00:00"
+    },
+    {
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T13:30:05+00:00"
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T13:16:33+00:00"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T13:16:08+00:00"
+    },
+    {
+      "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+      "url": "https://therecord.media/poland-airline-cyberattack-europe",
+      "source": "The Record",
+      "date": "2026-12-14T13:15:00+00:00"
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T12:53:26+00:00"
+    },
+    {
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T12:53:15+00:00"
+    },
+    {
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T12:19:01+00:00"
+    },
+    {
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T12:06:52+00:00"
+    },
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T11:46:23+00:00"
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T11:40:03+00:00"
+    },
+    {
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T11:03:06+00:00"
+    },
+    {
+      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T10:59:08+00:00"
+    },
+    {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T10:40:07+00:00"
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T10:03:00+00:00"
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T09:28:23+00:00"
+    },
+    {
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T09:26:25+00:00"
+    },
+    {
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "source": "SecurityWeek",
+      "date": "2026-12-14T09:02:47+00:00"
+    },
+    {
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "date": "2026-12-14T08:44:29+00:00"
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T07:57:25+00:00"
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "The Hacker News",
+      "date": "2026-12-14T07:48:35+00:00"
+    },
+    {
+      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+      "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+      "source": "The Record",
+      "date": "2026-12-14T00:00:00+00:00"
+    },
     {
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
       "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -60,22 +246,10 @@
       "date": "2026-12-12T10:10:06+00:00"
     },
     {
-      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-      "source": "SecurityWeek",
-      "date": "2026-12-12T10:06:50+00:00"
-    },
-    {
       "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
       "source": "The Hacker News",
       "date": "2026-12-12T09:44:28+00:00"
-    },
-    {
-      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-      "source": "The Record",
-      "date": "2026-12-11T21:22:00+00:00"
     },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
@@ -84,34 +258,16 @@
       "date": "2026-12-11T21:13:30+00:00"
     },
     {
-      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-      "source": "The Record",
-      "date": "2026-12-11T21:02:00+00:00"
-    },
-    {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "source": "BleepingComputer",
       "date": "2026-12-11T20:16:48+00:00"
     },
     {
-      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-      "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-      "source": "The Record",
-      "date": "2026-12-11T19:44:00+00:00"
-    },
-    {
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
       "source": "BleepingComputer",
       "date": "2026-12-11T19:28:28+00:00"
-    },
-    {
-      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-      "source": "The Record",
-      "date": "2026-12-11T18:55:00+00:00"
     },
     {
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
@@ -138,52 +294,10 @@
       "date": "2026-12-11T17:48:35+00:00"
     },
     {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T17:30:58+00:00"
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T17:09:20+00:00"
-    },
-    {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "source": "The Hacker News",
       "date": "2026-12-11T16:41:37+00:00"
-    },
-    {
-      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-      "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-      "source": "The Record",
-      "date": "2026-12-11T16:28:00+00:00"
-    },
-    {
-      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T15:25:18+00:00"
-    },
-    {
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T15:01:11+00:00"
-    },
-    {
-      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T14:15:00+00:00"
-    },
-    {
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T14:00:00+00:00"
     },
     {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
@@ -192,124 +306,16 @@
       "date": "2026-12-11T13:37:18+00:00"
     },
     {
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T13:32:50+00:00"
-    },
-    {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "source": "Krebs on Security",
       "date": "2026-12-11T13:07:34+00:00"
     },
     {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T12:40:00+00:00"
-    },
-    {
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T12:15:28+00:00"
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T12:00:03+00:00"
-    },
-    {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "source": "CISA Advisories",
       "date": "2026-12-11T12:00:00+00:00"
-    },
-    {
-      "title": "Avant Data Breach Impacts Close to 11 Million People",
-      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T11:54:55+00:00"
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T10:58:58+00:00"
-    },
-    {
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T10:42:05+00:00"
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T09:34:17+00:00"
-    },
-    {
-      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T09:33:14+00:00"
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T09:19:37+00:00"
-    },
-    {
-      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "source": "SecurityWeek",
-      "date": "2026-12-11T08:56:38+00:00"
-    },
-    {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T08:23:15+00:00"
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T08:13:21+00:00"
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T07:19:57+00:00"
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T07:06:30+00:00"
-    },
-    {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T07:04:46+00:00"
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T06:35:13+00:00"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T05:03:54+00:00"
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -442,12 +448,6 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
       "source": "Dark Reading",
       "date": "2026-12-08T22:35:06+00:00"
-    },
-    {
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "source": "Dark Reading",
-      "date": "2026-12-08T21:38:32+00:00"
     },
     {
       "title": "Schneider Electric Oracle Java SE and OpenJDK",
