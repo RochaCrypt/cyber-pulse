@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:48:25.523743+00:00",
+  "updated": "2026-12-17T04:53:07.899026+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,12 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T01:34:34+00:00"
+    },
     {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -316,12 +322,6 @@
       "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
       "source": "Dark Reading",
       "date": "2026-12-15T21:06:58+00:00"
-    },
-    {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "date": "2026-12-15T20:53:52+00:00"
     },
     {
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
