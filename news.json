@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:44:11.391369+00:00",
+  "updated": "2026-12-18T19:31:23.644598+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,60 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "source": "Dark Reading",
+      "date": "2026-12-18T18:38:26+00:00"
+    },
+    {
+      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+      "url": "https://therecord.media/italy-social-media-ban-children",
+      "source": "The Record",
+      "date": "2026-12-18T18:32:00+00:00"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:45:31+00:00"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:44:35+00:00"
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source": "The Record",
+      "date": "2026-12-18T15:22:00+00:00"
+    },
+    {
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "source": "The Record",
+      "date": "2026-12-18T15:21:00+00:00"
+    },
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T15:00:10+00:00"
+    },
+    {
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "source": "Dark Reading",
+      "date": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "source": "SecurityWeek",
+      "date": "2026-12-18T14:36:17+00:00"
+    },
     {
       "title": "Fake Job Interview Led to 1Password Data Breach",
       "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
@@ -96,12 +150,6 @@
       "date": "2026-12-18T10:20:40+00:00"
     },
     {
-      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-      "source": "The Record",
-      "date": "2026-12-18T09:17:00+00:00"
-    },
-    {
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "BleepingComputer",
@@ -112,12 +160,6 @@
       "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
       "source": "SecurityWeek",
       "date": "2026-12-18T09:12:30+00:00"
-    },
-    {
-      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-      "source": "The Record",
-      "date": "2026-12-18T09:10:00+00:00"
     },
     {
       "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
@@ -168,6 +210,12 @@
       "date": "2026-12-18T05:18:19+00:00"
     },
     {
+      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "source": "Dark Reading",
+      "date": "2026-12-17T22:55:02+00:00"
+    },
+    {
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
       "source": "Dark Reading",
@@ -190,12 +238,6 @@
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "source": "The Hacker News",
       "date": "2026-12-17T19:48:21+00:00"
-    },
-    {
-      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-      "source": "The Record",
-      "date": "2026-12-17T19:33:00+00:00"
     },
     {
       "title": "Redis suffers security breach exposing customer database backups",
@@ -246,12 +288,6 @@
       "date": "2026-12-17T14:55:00+00:00"
     },
     {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17T14:49:19+00:00"
-    },
-    {
       "title": "Redis Development Systems Hacked, Customer Data Exposed",
       "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
       "source": "SecurityWeek",
@@ -264,22 +300,10 @@
       "date": "2026-12-17T14:27:54+00:00"
     },
     {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17T14:24:20+00:00"
-    },
-    {
       "title": "TikTok fined $2 bilion in Europe over addictive design",
       "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
       "source": "BleepingComputer",
       "date": "2026-12-17T13:24:48+00:00"
-    },
-    {
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "source": "SecurityWeek",
-      "date": "2026-12-17T12:34:51+00:00"
     },
     {
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -366,12 +390,6 @@
       "date": "2026-12-17T11:19:46+00:00"
     },
     {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T10:00:00+00:00"
-    },
-    {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "source": "Dark Reading",
@@ -438,18 +456,6 @@
       "date": "2026-12-15T22:06:45+00:00"
     },
     {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "source": "Dark Reading",
-      "date": "2026-12-15T21:06:58+00:00"
-    },
-    {
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "source": "Dark Reading",
-      "date": "2026-12-15T17:46:26+00:00"
-    },
-    {
       "title": "Siemens WIBU CodeMeter Runtime",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "source": "CISA Advisories",
@@ -460,12 +466,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
       "source": "CISA Advisories",
       "date": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "source": "Dark Reading",
-      "date": "2026-12-14T22:32:08+00:00"
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
