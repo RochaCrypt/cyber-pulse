@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:50:37.960461+00:00",
+  "updated": "2026-12-18T01:14:52.841157+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,18 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "date": "2026-12-17T22:35:32+00:00"
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "date": "2026-12-17T21:30:07+00:00"
+    },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -454,18 +466,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
       "source": "Dark Reading",
       "date": "2026-12-14T20:49:59+00:00"
-    },
-    {
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-      "source": "Dark Reading",
-      "date": "2026-12-14T15:33:19+00:00"
-    },
-    {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "source": "Dark Reading",
-      "date": "2026-12-11T21:13:30+00:00"
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
