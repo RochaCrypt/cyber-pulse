@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:41:54.199117+00:00",
+  "updated": "2026-12-19T19:33:03.326550+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -12,8 +12,8 @@
   ],
   "items": [
     {
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "date": "2026-12-19T15:26:32+00:00"
     },
