@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:19:33.629162+00:00",
+  "updated": "2026-12-21T12:39:42.535432+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,78 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T11:38:02+00:00"
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "source": "Dark Reading",
+      "date": "2026-12-21T11:30:35+00:00"
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21T11:30:25+00:00"
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21T11:30:00+00:00"
+    },
+    {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "source": "SecurityWeek",
+      "date": "2026-12-21T11:17:50+00:00"
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "source": "Dark Reading",
+      "date": "2026-12-21T11:14:11+00:00"
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "source": "Dark Reading",
+      "date": "2026-12-21T11:05:15+00:00"
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "source": "SecurityWeek",
+      "date": "2026-12-21T10:40:10+00:00"
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek",
+      "date": "2026-12-21T09:50:31+00:00"
+    },
+    {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek",
+      "date": "2026-12-21T08:37:18+00:00"
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek",
+      "date": "2026-12-21T08:26:35+00:00"
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21T07:27:23+00:00"
+    },
     {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -186,18 +258,6 @@
       "date": "2026-12-18T14:00:00+00:00"
     },
     {
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T12:53:57+00:00"
-    },
-    {
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T12:20:42+00:00"
-    },
-    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "source": "The Hacker News",
@@ -208,12 +268,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "date": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T11:41:57+00:00"
     },
     {
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
@@ -240,12 +294,6 @@
       "date": "2026-12-18T11:13:35+00:00"
     },
     {
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T11:04:15+00:00"
-    },
-    {
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "source": "BleepingComputer",
@@ -256,12 +304,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "BleepingComputer",
       "date": "2026-12-18T09:16:32+00:00"
-    },
-    {
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T09:12:30+00:00"
     },
     {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -288,24 +330,6 @@
       "date": "2026-12-18T06:00:54+00:00"
     },
     {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18T05:21:43+00:00"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18T05:21:26+00:00"
-    },
-    {
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18T05:18:19+00:00"
-    },
-    {
       "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
       "source": "Dark Reading",
@@ -328,12 +352,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
       "source": "BleepingComputer",
       "date": "2026-12-17T20:19:23+00:00"
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T19:24:00+00:00"
     },
     {
       "title": "Inductive Automation Ignition",
@@ -432,12 +450,6 @@
       "date": "2026-12-16T15:48:55+00:00"
     },
     {
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "source": "Dark Reading",
-      "date": "2026-12-16T14:46:24+00:00"
-    },
-    {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
@@ -448,18 +460,6 @@
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
       "date": "2026-12-16T03:00:29+00:00"
-    },
-    {
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "source": "Dark Reading",
-      "date": "2026-12-16T01:00:00+00:00"
-    },
-    {
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "source": "Dark Reading",
-      "date": "2026-12-15T22:27:20+00:00"
     },
     {
       "title": "Siemens Polarion",
