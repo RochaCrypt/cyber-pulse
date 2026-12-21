@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:07:15.763391+00:00",
+  "updated": "2026-12-21T04:19:33.629162+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,12 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T03:53:54+00:00"
+    },
     {
       "title": "Senate approves FISA renewal, sending it to Trump",
       "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
@@ -328,12 +334,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "source": "BleepingComputer",
       "date": "2026-12-17T19:24:00+00:00"
-    },
-    {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17T17:32:37+00:00"
     },
     {
       "title": "Inductive Automation Ignition",
