@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:28:55.635674+00:00",
+  "updated": "2026-12-22T03:02:55.610792+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -12,7 +12,31 @@
   ],
   "items": [
     {
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "date": "2026-12-21T23:05:56+00:00"
+    },
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "date": "2026-12-21T23:00:16+00:00"
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "source": "Dark Reading",
+      "date": "2026-12-21T21:48:37+00:00"
+    },
+    {
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "source": "The Record",
+      "date": "2026-12-21T21:20:00+00:00"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "source": "BleepingComputer",
       "date": "2026-12-21T21:02:55+00:00"
@@ -234,12 +258,6 @@
       "date": "2026-12-20T16:43:00+00:00"
     },
     {
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "source": "The Record",
-      "date": "2026-12-20T16:22:00+00:00"
-    },
-    {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "source": "BleepingComputer",
@@ -310,12 +328,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
       "source": "Dark Reading",
       "date": "2026-12-18T20:11:56+00:00"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "date": "2026-12-18T19:54:51+00:00"
     },
     {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -444,12 +456,6 @@
       "date": "2026-12-17T12:00:00+00:00"
     },
     {
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "source": "Dark Reading",
-      "date": "2026-12-17T06:00:00+00:00"
-    },
-    {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
@@ -484,12 +490,6 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02T15:17:48+00:00"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "source": "Krebs on Security",
-      "date": "2026-11-21T00:36:39+00:00"
     }
   ]
 }
