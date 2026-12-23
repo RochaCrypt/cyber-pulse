@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:28:35.169354+00:00",
+  "updated": "2026-12-23T23:58:16.521032+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,42 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "source": "The Record",
+      "date": "2026-12-23T21:25:00+00:00"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T20:56:29+00:00"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T20:19:22+00:00"
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "source": "Dark Reading",
+      "date": "2026-12-23T20:00:16+00:00"
+    },
+    {
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source": "The Record",
+      "date": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T19:36:16+00:00"
     },
     {
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -222,22 +258,10 @@
       "date": "2026-12-22T19:22:06+00:00"
     },
     {
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "source": "The Record",
-      "date": "2026-12-22T18:51:00+00:00"
-    },
-    {
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "source": "BleepingComputer",
       "date": "2026-12-22T18:50:58+00:00"
-    },
-    {
-      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-      "source": "The Record",
-      "date": "2026-12-22T18:14:00+00:00"
     },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -268,12 +292,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "source": "BleepingComputer",
       "date": "2026-12-22T15:36:47+00:00"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T14:53:38+00:00"
     },
     {
       "title": "Game Over: Continue?",
@@ -310,18 +328,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "date": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T11:11:31+00:00"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T10:05:05+00:00"
     },
     {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
@@ -382,12 +388,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
       "source": "Dark Reading",
       "date": "2026-12-18T21:36:22+00:00"
-    },
-    {
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "source": "Dark Reading",
-      "date": "2026-12-18T20:11:56+00:00"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
