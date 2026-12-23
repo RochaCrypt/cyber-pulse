@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:09:10.514692+00:00",
+  "updated": "2026-12-23T19:28:35.169354+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -11,6 +11,114 @@
     "CISA Advisories"
   ],
   "items": [
+    {
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "source": "Dark Reading",
+      "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T18:33:14+00:00"
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T17:40:49+00:00"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "source": "Dark Reading",
+      "date": "2026-12-23T17:05:31+00:00"
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T16:50:51+00:00"
+    },
+    {
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "source": "The Record",
+      "date": "2026-12-23T16:30:00+00:00"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T16:09:00+00:00"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T15:43:25+00:00"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T15:29:06+00:00"
+    },
+    {
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "source": "The Record",
+      "date": "2026-12-23T15:20:00+00:00"
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T15:00:10+00:00"
+    },
+    {
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "source": "The Record",
+      "date": "2026-12-23T14:33:00+00:00"
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T13:54:39+00:00"
+    },
+    {
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "source": "SecurityWeek",
+      "date": "2026-12-23T13:49:52+00:00"
+    },
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T12:56:04+00:00"
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T12:16:48+00:00"
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T12:09:21+00:00"
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-23T12:00:00+00:00"
+    },
     {
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
@@ -96,6 +204,12 @@
       "date": "2026-12-22T22:27:55+00:00"
     },
     {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "source": "Dark Reading",
+      "date": "2026-12-22T21:30:16+00:00"
+    },
+    {
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "source": "BleepingComputer",
@@ -132,12 +246,6 @@
       "date": "2026-12-22T17:42:41+00:00"
     },
     {
-      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-      "url": "https://therecord.media/uk-labor-party-data-breach",
-      "source": "The Record",
-      "date": "2026-12-22T17:39:00+00:00"
-    },
-    {
       "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
       "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
       "source": "The Hacker News",
@@ -156,22 +264,10 @@
       "date": "2026-12-22T16:32:08+00:00"
     },
     {
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "source": "The Record",
-      "date": "2026-12-22T16:20:00+00:00"
-    },
-    {
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "source": "BleepingComputer",
       "date": "2026-12-22T15:36:47+00:00"
-    },
-    {
-      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-      "source": "The Record",
-      "date": "2026-12-22T15:30:00+00:00"
     },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -204,28 +300,10 @@
       "date": "2026-12-22T12:26:58+00:00"
     },
     {
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "source": "SecurityWeek",
-      "date": "2026-12-22T12:18:55+00:00"
-    },
-    {
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
       "source": "BleepingComputer",
       "date": "2026-12-22T12:17:34+00:00"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T12:01:04+00:00"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T12:00:00+00:00"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -246,42 +324,6 @@
       "date": "2026-12-22T10:05:05+00:00"
     },
     {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T09:01:11+00:00"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T08:51:20+00:00"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T07:33:08+00:00"
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T02:39:40+00:00"
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T02:28:11+00:00"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T02:26:28+00:00"
-    },
-    {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "source": "Dark Reading",
@@ -294,34 +336,16 @@
       "date": "2026-12-21T23:05:56+00:00"
     },
     {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T23:00:16+00:00"
-    },
-    {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
       "date": "2026-12-21T21:48:37+00:00"
     },
     {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T21:02:55+00:00"
-    },
-    {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "source": "Dark Reading",
       "date": "2026-12-21T19:31:58+00:00"
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer",
-      "date": "2026-12-21T19:02:59+00:00"
     },
     {
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
@@ -364,24 +388,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
       "source": "Dark Reading",
       "date": "2026-12-18T20:11:56+00:00"
-    },
-    {
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "source": "Dark Reading",
-      "date": "2026-12-18T18:38:26+00:00"
-    },
-    {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "source": "Dark Reading",
-      "date": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-      "source": "Dark Reading",
-      "date": "2026-12-18T14:00:00+00:00"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -450,22 +456,16 @@
       "date": "2026-12-17T12:00:00+00:00"
     },
     {
-      "title": "Oxford Instruments Imaris Viewer",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-      "source": "CISA Advisories",
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
       "title": "Netis Systems MW5360",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00+00:00"
     },
     {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "source": "CISA Advisories",
-      "date": "2026-12-16T12:00:00+00:00"
+      "date": "2026-12-17T12:00:00+00:00"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
