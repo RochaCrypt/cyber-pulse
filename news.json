@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:22:44.389619+00:00",
+  "updated": "2026-12-24T19:48:06.887555+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,48 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24T16:02:30+00:00"
+    },
+    {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source": "The Record",
+      "date": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "source": "Dark Reading",
+      "date": "2026-12-24T14:30:00+00:00"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24T14:09:37+00:00"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24T14:06:20+00:00"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-24T14:00:43+00:00"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "source": "Dark Reading",
+      "date": "2026-12-24T14:00:33+00:00"
     },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -54,6 +96,12 @@
       "date": "2026-12-24T09:49:51+00:00"
     },
     {
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source": "The Record",
+      "date": "2026-12-24T09:30:00+00:00"
+    },
+    {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "source": "The Hacker News",
@@ -90,10 +138,10 @@
       "date": "2026-12-24T05:48:28+00:00"
     },
     {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "The Record",
-      "date": "2026-12-24T00:00:00+00:00"
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "source": "Dark Reading",
+      "date": "2026-12-23T22:51:14+00:00"
     },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -130,6 +178,12 @@
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "source": "The Hacker News",
       "date": "2026-12-23T19:36:16+00:00"
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "source": "Dark Reading",
+      "date": "2026-12-23T18:49:38+00:00"
     },
     {
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -180,12 +234,6 @@
       "date": "2026-12-23T15:29:06+00:00"
     },
     {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "source": "The Record",
-      "date": "2026-12-23T15:20:00+00:00"
-    },
-    {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "source": "BleepingComputer",
@@ -234,28 +282,10 @@
       "date": "2026-12-23T11:49:58+00:00"
     },
     {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23T11:43:04+00:00"
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23T11:41:17+00:00"
-    },
-    {
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "source": "BleepingComputer",
       "date": "2026-12-23T10:40:05+00:00"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23T10:00:46+00:00"
     },
     {
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -318,12 +348,6 @@
       "date": "2026-12-22T19:22:06+00:00"
     },
     {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T18:50:58+00:00"
-    },
-    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
@@ -364,30 +388,6 @@
       "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
       "source": "Dark Reading",
       "date": "2026-12-21T14:00:24+00:00"
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "source": "Dark Reading",
-      "date": "2026-12-21T11:30:35+00:00"
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "source": "Dark Reading",
-      "date": "2026-12-21T11:14:11+00:00"
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "source": "Dark Reading",
-      "date": "2026-12-21T11:05:15+00:00"
-    },
-    {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "source": "Dark Reading",
-      "date": "2026-12-18T21:36:22+00:00"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
