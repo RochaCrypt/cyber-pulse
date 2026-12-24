@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:48:06.887555+00:00",
+  "updated": "2026-12-24T23:56:12.739677+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,12 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "date": "2026-12-24T20:35:45+00:00"
     },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -334,12 +340,6 @@
       "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
       "source": "Dark Reading",
       "date": "2026-12-22T21:30:16+00:00"
-    },
-    {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T21:25:12+00:00"
     },
     {
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
