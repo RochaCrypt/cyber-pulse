@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:35:34.120796+00:00",
+  "updated": "2026-12-25T23:43:27.080622+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,12 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25T22:10:54+00:00"
     },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -196,12 +202,6 @@
       "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
       "source": "SecurityWeek",
       "date": "2026-12-24T06:29:15+00:00"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24T05:48:28+00:00"
     },
     {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
