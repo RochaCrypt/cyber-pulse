@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:10:51.527955+00:00",
+  "updated": "2026-12-25T19:35:34.120796+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,30 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25T18:28:52+00:00"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25T17:19:21+00:00"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25T15:53:47+00:00"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "date": "2026-12-25T15:21:32+00:00"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -216,12 +240,6 @@
       "date": "2026-12-23T20:00:00+00:00"
     },
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23T19:36:16+00:00"
-    },
-    {
       "title": "Healthcare Gets New AI-Focused Playbooks",
       "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
       "source": "Dark Reading",
@@ -246,22 +264,10 @@
       "date": "2026-12-23T17:05:31+00:00"
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23T16:50:51+00:00"
-    },
-    {
       "title": "Fidelity becomes latest UK investment platform to report data breach",
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "source": "The Record",
       "date": "2026-12-23T16:30:00+00:00"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23T16:09:00+00:00"
     },
     {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -322,12 +328,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
       "source": "BleepingComputer",
       "date": "2026-12-23T08:30:49+00:00"
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T22:32:06+00:00"
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
