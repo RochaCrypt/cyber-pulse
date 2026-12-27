@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:54:14.695089+00:00",
+  "updated": "2026-12-27T20:25:16.489245+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,12 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-27T16:40:59+00:00"
     },
     {
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -292,12 +298,6 @@
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "source": "The Record",
       "date": "2026-12-23T16:30:00+00:00"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-23T15:00:10+00:00"
     },
     {
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
