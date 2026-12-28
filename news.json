@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:39:16.176419+00:00",
+  "updated": "2026-12-28T07:47:16.658174+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,48 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "source": "SecurityWeek",
+      "date": "2026-12-28T07:27:09+00:00"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28T05:46:55+00:00"
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "source": "SecurityWeek",
+      "date": "2026-12-28T05:41:08+00:00"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28T04:34:56+00:00"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28T04:16:20+00:00"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28T03:49:24+00:00"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28T03:04:29+00:00"
     },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -120,22 +162,10 @@
       "date": "2026-12-25T06:09:38+00:00"
     },
     {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25T05:46:28+00:00"
-    },
-    {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "source": "BleepingComputer",
       "date": "2026-12-24T20:35:45+00:00"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24T16:02:30+00:00"
     },
     {
       "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
@@ -148,18 +178,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "source": "Dark Reading",
       "date": "2026-12-24T14:30:00+00:00"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24T14:09:37+00:00"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24T14:06:20+00:00"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -214,12 +232,6 @@
       "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
       "source": "The Record",
       "date": "2026-12-24T09:30:00+00:00"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24T09:24:19+00:00"
     },
     {
       "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
@@ -316,18 +328,6 @@
       "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
       "source": "SecurityWeek",
       "date": "2026-12-23T11:49:58+00:00"
-    },
-    {
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "source": "SecurityWeek",
-      "date": "2026-12-23T09:22:29+00:00"
-    },
-    {
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-      "source": "SecurityWeek",
-      "date": "2026-12-23T09:15:10+00:00"
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
