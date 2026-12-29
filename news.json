@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:30:04.870465+00:00",
+  "updated": "2026-12-29T18:33:01.320122+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,144 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "source": "SecurityWeek",
+      "date": "2026-12-29T17:58:28+00:00"
+    },
+    {
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "source": "The Record",
+      "date": "2026-12-29T16:45:00+00:00"
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T16:32:43+00:00"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T16:11:48+00:00"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T16:11:45+00:00"
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T16:07:53+00:00"
+    },
+    {
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "source": "The Record",
+      "date": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T15:00:16+00:00"
+    },
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T14:43:10+00:00"
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "source": "Dark Reading",
+      "date": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
+      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "source": "Dark Reading",
+      "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "source": "The Record",
+      "date": "2026-12-29T13:30:00+00:00"
+    },
+    {
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "source": "The Record",
+      "date": "2026-12-29T13:27:00+00:00"
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "source": "SecurityWeek",
+      "date": "2026-12-29T13:02:30+00:00"
+    },
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "source": "SecurityWeek",
+      "date": "2026-12-29T13:00:19+00:00"
+    },
+    {
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "source": "The Record",
+      "date": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T12:46:39+00:00"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T12:31:15+00:00"
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T12:28:42+00:00"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T12:15:11+00:00"
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29T12:03:05+00:00"
+    },
+    {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer",
+      "date": "2026-12-29T10:56:50+00:00"
+    },
+    {
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "source": "SecurityWeek",
+      "date": "2026-12-29T10:50:00+00:00"
     },
     {
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
@@ -114,60 +252,6 @@
       "date": "2026-12-28T19:59:35+00:00"
     },
     {
-      "title": "University of Arizona delays classes after cyberattack",
-      "url": "https://therecord.media/arizona-cyberattack-university-ai",
-      "source": "The Record",
-      "date": "2026-12-28T19:15:00+00:00"
-    },
-    {
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
-      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-      "source": "The Record",
-      "date": "2026-12-28T18:59:00+00:00"
-    },
-    {
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "source": "The Record",
-      "date": "2026-12-28T17:15:00+00:00"
-    },
-    {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T17:00:39+00:00"
-    },
-    {
-      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-      "source": "The Record",
-      "date": "2026-12-28T16:45:00+00:00"
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T16:27:40+00:00"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T16:09:24+00:00"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T16:04:50+00:00"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T15:47:05+00:00"
-    },
-    {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "source": "BleepingComputer",
@@ -178,12 +262,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
       "source": "BleepingComputer",
       "date": "2026-12-28T15:23:54+00:00"
-    },
-    {
-      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "source": "The Record",
-      "date": "2026-12-28T14:45:00+00:00"
     },
     {
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
@@ -238,72 +316,6 @@
       "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
       "source": "SecurityWeek",
       "date": "2026-12-28T09:04:53+00:00"
-    },
-    {
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "source": "SecurityWeek",
-      "date": "2026-12-28T07:50:08+00:00"
-    },
-    {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "source": "SecurityWeek",
-      "date": "2026-12-28T07:27:09+00:00"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T05:46:55+00:00"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "source": "SecurityWeek",
-      "date": "2026-12-28T05:41:08+00:00"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "date": "2026-12-28T04:34:56+00:00"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "date": "2026-12-27T16:40:59+00:00"
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "BleepingComputer",
-      "date": "2026-12-27T15:37:46+00:00"
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "source": "BleepingComputer",
-      "date": "2026-12-26T16:49:38+00:00"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "source": "BleepingComputer",
-      "date": "2026-12-26T15:32:34+00:00"
-    },
-    {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "source": "BleepingComputer",
-      "date": "2026-12-26T14:31:40+00:00"
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "source": "SecurityWeek",
-      "date": "2026-12-25T12:33:46+00:00"
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -382,18 +394,6 @@
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
       "date": "2026-12-21T23:05:56+00:00"
-    },
-    {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "source": "Dark Reading",
-      "date": "2026-12-21T21:48:37+00:00"
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "source": "Dark Reading",
-      "date": "2026-12-21T19:31:58+00:00"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
