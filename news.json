@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:50:37.825326+00:00",
+  "updated": "2026-12-31T02:12:53.721052+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,24 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "date": "2026-12-31T01:14:13+00:00"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "date": "2026-12-30T22:47:28+00:00"
+    },
+    {
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "source": "The Record",
+      "date": "2026-12-30T22:00:00+00:00"
     },
     {
       "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
@@ -88,12 +106,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
       "date": "2026-12-30T13:10:18+00:00"
-    },
-    {
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-      "source": "The Record",
-      "date": "2026-12-30T13:00:00+00:00"
     },
     {
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -312,22 +324,10 @@
       "date": "2026-12-29T10:25:43+00:00"
     },
     {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-29T09:16:32+00:00"
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "source": "The Hacker News",
       "date": "2026-12-29T07:50:25+00:00"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29T04:18:04+00:00"
     },
     {
       "title": "A Tour of Hacktivism in the United States",
