@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:01:25.059918+00:00",
+  "updated": "2027-01-01T07:53:52.265820+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,30 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T07:02:29+00:00"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T06:54:38+00:00"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T05:47:13+00:00"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T02:03:26+00:00"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -270,28 +294,10 @@
       "date": "2026-12-30T08:14:11+00:00"
     },
     {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
-      "date": "2026-12-30T07:57:59+00:00"
-    },
-    {
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
       "source": "SecurityWeek",
       "date": "2026-12-30T07:23:20+00:00"
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "date": "2026-12-30T05:18:45+00:00"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News",
-      "date": "2026-12-30T02:38:42+00:00"
     },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -322,12 +328,6 @@
       "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
       "source": "SecurityWeek",
       "date": "2026-12-29T17:58:28+00:00"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29T16:11:48+00:00"
     },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
