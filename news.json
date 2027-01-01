@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:26:45.378981+00:00",
+  "updated": "2027-01-01T00:01:25.059918+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,12 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-31T20:56:54+00:00"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -70,6 +76,12 @@
       "url": "https://therecord.media/spain-football-rfef-cyberattack",
       "source": "The Record",
       "date": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-31T12:00:00+00:00"
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -312,12 +324,6 @@
       "date": "2026-12-29T17:58:28+00:00"
     },
     {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-29T16:32:43+00:00"
-    },
-    {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "source": "The Hacker News",
@@ -464,12 +470,6 @@
     {
       "title": "Tycon Systems TPDIN-SC48-20",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "source": "CISA Advisories",
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "OFFIS DCMTK",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00+00:00"
     },
