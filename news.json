@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:33:43.432066+00:00",
+  "updated": "2027-01-02T03:06:29.124382+00:00",
   "count": 80,
   "sources": [
     "The Hacker News",
@@ -16,6 +16,12 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02T01:52:58+00:00"
     },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -202,12 +208,6 @@
       "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
       "source": "The Hacker News",
       "date": "2026-12-31T01:18:44+00:00"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source": "The Hacker News",
-      "date": "2026-12-31T01:14:13+00:00"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
